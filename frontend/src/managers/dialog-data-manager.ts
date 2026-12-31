@@ -12,30 +12,28 @@ export const loadDialogData = (scene: Phaser.Scene): DialogData[] => {
       (dialog: RawDialogData, index: number): DialogData => ({
         id: dialog.id || `d-${index}`,
         description: dialog.description,
-        questStart: [
-          dialog.questStart ?? [],
-          dialog.questStartIAGenerated ?? [],
-        ].filter(isNotEmpty),
+        questStart: [dialog.questStart ?? [], dialog.questStartIA ?? []].filter(
+          isNotEmpty,
+        ),
         questInProgress: [
           dialog.questInProgress ?? [],
-          dialog.questInProgressIAGenerated ?? [],
+          dialog.questInProgressIA ?? [],
         ].filter(isNotEmpty),
         questPartiallyCompleted: [
           dialog.questPartiallyCompleted ?? [],
-          dialog.questPartiallyCompletedIAGenerated ?? [],
+          dialog.questPartiallyCompletedIA ?? [],
         ].filter(isNotEmpty),
         questFinished: [
           dialog.questFinished ?? [],
-          dialog.questFinishedIAGenerated ?? [],
+          dialog.questFinishedIA ?? [],
         ].filter(isNotEmpty),
         questWrongItem: [
           dialog.questWrongItem ?? [],
-          dialog.questWrongItemIAGenerated ?? [],
+          dialog.questWrongItemIA ?? [],
         ].filter(isNotEmpty),
-        questHints: [
-          dialog.questHints ?? [],
-          dialog.hintsIAGenerated ?? [],
-        ].filter(isNotEmpty),
+        questHints: [dialog.questHints ?? [], dialog.questHintsIA ?? []].filter(
+          isNotEmpty,
+        ),
         options: dialog.options,
         correctOption: dialog.correctOption,
         asset: dialog.assetKey

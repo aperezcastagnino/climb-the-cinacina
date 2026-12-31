@@ -4,6 +4,8 @@
 
 **Climb the Cinacina** is a 2D web game for practicing English. It was developed as the undergraduate thesis project (*proyecto de grado*) at the [School of Engineering](https://www.fing.edu.uy/) (Facultad de Ingeniería) of the [Universidad de la República](https://udelar.edu.uy/) (Udelar), Uruguay.
 
+**[Play online](https://aperezcastagnino.github.io/climb-the-cinacina/)**
+
 ## The game
 
 Players explore a map and talk to characters who ask for things in English: "I need one cherry", "Can you help me find three tiny frogs?". To move forward, they have to understand the request, find the right items and deliver the requested quantity.
@@ -49,7 +51,7 @@ npm install
 npm start
 ```
 
-The game will be available at <http://localhost:5173/tecina/>.
+The game will be available at <http://localhost:5173/>.
 
 ### API (optional)
 

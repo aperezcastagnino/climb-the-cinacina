@@ -1,14 +1,14 @@
 {
-  "name": "tecina",
+  "name": "climb-the-cinacina",
   "description": "Phaser 3 with TypeScript using Vite.",
-  "version": "0.0.1",
+  "version": "1.0.1",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aperezcastagnino/tecina"
+    "url": "git+https://github.com/aperezcastagnino/climb-the-cinacina"
   },
   "license": "MIT",
-  "homepage": "https://github.com/aperezcastagnino/tecina#readme",
+  "homepage": "https://github.com/aperezcastagnino/climb-the-cinacina#readme",
   "scripts": {
     "start": "vite",
     "build": "tsc && vite build",
